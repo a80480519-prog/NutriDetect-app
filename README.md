@@ -35,26 +35,21 @@ git clone https://github.com/Areeba191/NutriDetect-app.git
 ### 2️⃣ Navigate to project directory
 cd NutriDetect-app
 
-shell
-Copy code
+
 
 ### 3️⃣ Install required packages
 pip install flask
 
-shell
-Copy code
+
 
 ### 4️⃣ Run the application
 python app.py
 
-shell
-Copy code
 
 ### 5️⃣ Open in browser
 http://127.0.0.1:5000
 
-yaml
-Copy code
+
 
 ---
 
@@ -70,10 +65,7 @@ NutriDetect-app/
 │ └── images/
 └── README.md
 
-yaml
-Copy code
 
----
 
 ## 📊 Features
 
