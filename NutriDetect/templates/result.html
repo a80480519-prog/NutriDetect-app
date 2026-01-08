@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="banner">
+    <h1>Analysis Result</h1>
+</div>
+
+<div class="container">
+
+{% if info %}
+    <img src="/static/images/{{ info.image }}" class="result-img">
+
+    <h2>{{ vitamin }}</h2>
+
+    <p><b>Why deficiency happens:</b> {{ info.cause }}</p>
+    <p><b>Benefits:</b> {{ info.benefits }}</p>
+    <p><b>Recommended Foods:</b> {{ info.foods | join(", ") }}</p>
+    <p><b>Do:</b> {{ info.dos }}</p>
+    <p><b>Don't:</b> {{ info.donts }}</p>
+
+{% else %}
+    <p class="error">Symptoms unclear. Please describe more clearly.</p>
+{% endif %}
+
+<a href="/" class="back">⬅ Back</a>
+
+</div>
+<footer>
+    <p><b>Disclaimer:</b> This web app is for educational purposes only.
+    It does not replace professional medical advice.</p>
+    <p>© 2025 NutriDetect | AI Health Assistant</p>
+</footer>
+
+</body>
+</html>

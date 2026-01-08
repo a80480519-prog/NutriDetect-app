@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NutriDetect</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="banner">
+    <img src="/static/images/logo.png" class="logo">
+    <h1>NutriDetect</h1>
+    <p>AI Vitamin Deficiency Analyzer</p>
+</div>
+
+<div class="container">
+
+    <form action="/analyze" method="POST">
+
+        <div class="search-box">
+            <input id="condition" name="condition"
+                   placeholder="Describe symptoms e.g. tired, bone pain">
+            <span class="arrow" onclick="toggleSuggestions()">▼</span>
+        </div>
+
+        <!-- 🔽 Suggestions -->
+        <div id="suggestionBox" class="suggestions" style="display:none;">
+            <span onclick="fillText('fatigue')">Fatigue</span>
+            <span onclick="fillText('numbness')">Numbness</span>
+            <span onclick="fillText('bone pain')">Bone Pain</span>
+            <span onclick="fillText('joint pain')">Joint Pain</span>
+            <span onclick="fillText('hair fall')">Hair Fall</span>
+            <span onclick="fillText('dry skin')">Dry Skin</span>
+            <span onclick="fillText('frequent cold')">Frequent Cold</span>
+            <span onclick="fillText('bleeding gums')">Bleeding Gums</span>
+            <span onclick="fillText('night blindness')">Night Blindness</span>
+            <span onclick="fillText('memory loss')">Memory Loss</span>
+        </div>
+
+        <button type="submit">🔍 Analyze</button>
+    </form>
+
+</div>
+
+<footer>
+    <p><b>Disclaimer:</b> This web app is for educational purposes only.
+    It does not replace professional medical advice.</p>
+    <p>© 2025 NutriDetect | AI Health Assistant</p>
+</footer>
+
+<!-- ✅ INLINE JS (100% WORKING) -->
+<script>
+function toggleSuggestions() {
+    const box = document.getElementById("suggestionBox");
+    box.style.display = (box.style.display === "none") ? "block" : "none";
+}
+
+function fillText(text) {
+    document.getElementById("condition").value = text;
+    document.getElementById("suggestionBox").style.display = "none";
+}
+</script>
+
+</body>
+</html>
